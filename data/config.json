@@ -1,0 +1,16 @@
+{
+  "title": "方寸之间，自有天地",
+  "subtitle": "OUR ROOM, OUR UNIVERSE",
+  "college": "湘潭大学 · 自动化与电子信息学院",
+  "autoStart": false,
+  "quality": "auto",
+  "durations": [45, 45, 45, 45],
+  "musicVolume": 0.35,
+  "maxScenePhotos": 36,
+  "intro": {
+    "eyebrow": "A UNIVERSE OF OUR OWN",
+    "title": "方寸之间，\n自有天地。",
+    "description": "来自不同的地方，在同一片星空下相遇。\n让每个瞬间，随星河流转。"
+  },
+  "photoCaptions": {}
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex,nofollow" />
+  <meta name="theme-color" content="#050b17" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050b17'/%3E%3Cg stroke='%23e7c78c' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M32 11v42M11 32h42M17 17l30 30M47 17L17 47'/%3E%3C/g%3E%3Ccircle cx='32' cy='32' r='4.2' fill='%23f3d9a4'/%3E%3C/svg%3E" />
+  <title>方寸之间，自有天地 · 湘潭大学</title>
+  <script type="module" crossorigin src="./assets/index-bu80HkRT.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-JkNt5BBK.css">
+</head>
+<body>
+  <div id="app">
+    <div id="scene" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="vignette" aria-hidden="true"></div>
+
+    <div id="loader" class="loader" role="status"><div class="loader-mark">方寸之间</div><div class="loader-line"><i></i></div><p id="loading-text">正在点亮星光</p></div>
+    <div id="fatal" class="fatal" hidden><p>星空暂时无法开启</p><span id="fatal-detail">请尝试使用本机 Edge 或 Chrome 浏览器。</span><button onclick="location.reload()">重新加载</button></div>
+
+    <header class="topbar ui">
+      <div class="brand"><span class="brand-symbol">✳</span><span>方寸之间 <em>/</em> 自有天地<small>OUR ROOM, OUR UNIVERSE</small></span></div>
+      <div class="top-right"><span class="live-dot"></span><span>湘潭大学 · 自动化与电子信息学院</span><button id="help-toggle" aria-label="显示操作说明">?</button></div>
+    </header>
+
+    <main class="story" aria-live="polite">
+      <div class="shape-kicker"><span id="shape-no">01</span><i></i><span id="shape-name">螺旋银河</span></div>
+      <p class="eyebrow" id="eyebrow">A UNIVERSE OF OUR OWN</p>
+      <h1 id="intro-title">方寸之间，<br>自有天地。</h1>
+      <p id="intro-description" class="description">来自不同的地方，在同一片星空下相遇。<br>让每个瞬间，随星河流转。</p>
+      <p class="touch-hint">拖动旋转 · 点击照片</p>
+      <div class="story-rule"><span></span><b>OUR ROOM<br>OUR UNIVERSE</b></div>
+      <div id="intro-extra" class="intro-extra"></div>
+    </main>
+
+    <div class="scene-note ui"><span class="note-line"></span><span id="scene-note">螺旋银河 · 每颗微光都有故事</span></div>
+
+    <footer class="footer ui">
+      <div class="footer-caption"><span>一间寝室，一整个宇宙</span><small>SCROLL TO EXPLORE THE MOMENTS</small></div>
+      <nav id="shape-nav" class="shape-nav" aria-label="切换粒子形状">
+        <button data-shape="galaxy" class="active" aria-pressed="true"><span>01</span><b>螺旋银河</b></button><button data-shape="ring" aria-pressed="false"><span>02</span><b>环形星云</b></button><button data-shape="baby" aria-pressed="false"><span>03</span><b>粒子奶娃</b></button><button data-shape="house" aria-pressed="false"><span>04</span><b>家的轮廓</b></button>
+      </nav>
+      <div class="footer-actions"><button id="auto-btn" title="自动展示 A">自动播放 <span>OFF</span></button><button id="sound-btn" title="背景音乐 M" aria-label="背景音乐">♫</button><button id="fullscreen-btn" title="全屏 F" aria-label="全屏">⛶</button></div>
+    </footer>
+    <div id="auto-progress"><i></i></div>
+
+    <div id="photo-viewer" class="photo-viewer" hidden role="dialog" aria-modal="true" aria-label="照片特写">
+      <button id="photo-close" class="photo-close" aria-label="关闭照片">×</button>
+      <div class="photo-top"><span>MEMORY / <b id="photo-index"></b></span><span id="photo-category">我们的记忆</span></div>
+      <button id="photo-prev" class="photo-arrow prev" aria-label="上一张照片">‹</button>
+      <figure><img id="photo-original" alt="一张记忆照片"/><figcaption id="photo-caption"></figcaption></figure>
+      <button id="photo-next" class="photo-arrow next" aria-label="下一张照片">›</button>
+      <div class="photo-zoom"><button id="zoom-out" aria-label="缩小照片">−</button><span id="zoom-value">100%</span><button id="zoom-in" aria-label="放大照片">+</button></div>
+      <p class="photo-hint">← → 切换照片　·　滚轮缩放　·　ESC 返回星空</p>
+    </div>
+
+    <aside id="help" class="help ui" hidden><div class="help-header"><b>现场操作</b><button id="help-close" aria-label="关闭说明">×</button></div><p>键盘、鼠标与手势均可独立操作</p><dl><dt>1 — 4</dt><dd>切换粒子形状</dd><dt>空格</dt><dd>下一个形状</dd><dt>← / →</dt><dd>浏览照片</dd><dt>↑ / ↓</dt><dd>切换粒子形状</dd><dt>拖动 / 滚轮</dt><dd>旋转 / 缩放场景</dd><dt>A / F</dt><dd>自动播放 / 全屏</dd><dt>G / V</dt><dd>手势开关 / 摄像预览</dd><dt>M / H / R</dt><dd>音乐 / 隐藏界面 / 重置</dd><dt>Esc</dt><dd>退出照片特写</dd></dl><div class="help-status" id="gesture-status">手势未开启 · 按 G 启用</div><div class="quality"><span>画质</span><button data-quality="auto">自动</button><button data-quality="high">高</button><button data-quality="medium">中</button><button data-quality="low">低</button></div></aside>
+    <div id="toast" role="status"></div>
+    <video id="gesture-preview" playsinline muted hidden></video>
+    <audio id="music" loop preload="none"></audio>
+  </div>
+</body>
+</html>
